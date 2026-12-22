@@ -1,0 +1,27 @@
+target/
+*.class
+*.jar
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+
+# 本地 Python 虚拟环境（180MB，不上传）
+.venv310/
+.venv/
+__pycache__/
+*.pyc
+
+# 运行日志与临时文件
+*.log
+docs/bi-lab/api_test.log
+
+# Spark 本地落盘数据（可重新生成）
+data/output/
+data/warehouse/
+
+# 作业包解压中间产物（中文名乱码无法索引；原始 zip 在 D:\RPSA-Nngjjc-RWSJ-Ⅳ-main）
+docs/bi-lab/job-packs/

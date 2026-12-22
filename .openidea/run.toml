@@ -1,0 +1,8 @@
+[[configurations]]
+id = "maven:package"
+name = "mvn package"
+kind = "maven"
+command = "mvn"
+args = ["package"]
+cwd = "D:/risk-graph-lab"
+params = { arguments = "", executable = "mvn", projectDir = 'D:\risk-graph-lab', tasks = "package" }

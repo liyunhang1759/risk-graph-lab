@@ -1,0 +1,3 @@
+[languages.java.maven]
+home = "D:/maven/apache-maven-3.9.9"
+toolchains = 'D:\risk-graph-lab\pom.xml'
